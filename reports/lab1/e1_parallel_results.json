@@ -1,0 +1,31 @@
+{
+  "system_specs": {
+    "os": "Windows-10-10.0.26300-SP0",
+    "cpu_physical_cores": 10,
+    "cpu_logical_threads": 12,
+    "ram_total_gb": 15.69
+  },
+  "results": [
+    {
+      "master": "local[1]",
+      "runs_sec": [
+        2.7911,
+        1.0363,
+        0.7789
+      ],
+      "median_sec": 1.0363,
+      "partitions": 8
+    },
+    {
+      "master": "local[2]",
+      "runs_sec": [
+        1.8408,
+        1.529,
+        1.274
+      ],
+      "median_sec": 1.529,
+      "partitions": 8
+    }
+  ],
+  "speedup_factor": 0.68
+}
